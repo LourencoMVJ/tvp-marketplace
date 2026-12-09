@@ -27,6 +27,11 @@
 }
 
 html { scroll-behavior: smooth; }
+
+/* Equivale a um zoom-out de 20% em Windows/Linux (desktop e tablet). Em Mac e mobile mantém-se 100%. */
+@media (min-width: 768px) {
+  html:not([data-os="mac"]) { zoom: 0.8; }
+}
 body { background: var(--base); color: var(--ink); font-family: var(--font-sans); }
 
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }

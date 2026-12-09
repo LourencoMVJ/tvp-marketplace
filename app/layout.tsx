@@ -16,7 +16,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-MZ" className={jakarta.variable}>
+    <html lang="pt-MZ" className={jakarta.variable} suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if(/Mac|iPhone|iPad/.test(navigator.userAgent))document.documentElement.dataset.os="mac"`,
+          }}
+        />
+      </head>
       <body className="antialiased">{children}</body>
     </html>
   );
