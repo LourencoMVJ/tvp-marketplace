@@ -59,8 +59,3 @@ body { background: var(--base); color: var(--ink); font-family: var(--font-sans)
 .hero-enter { animation: hero-enter .3s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .hero-enter { animation: none; } }
 
-/* Miniaturas recortadas de uma prancha: esbate as margens para os cortes não ficarem visíveis. */
-.cat-thumb {
-  -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 70%, transparent 100%);
-  mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 70%, transparent 100%);
-}
