@@ -1,0 +1,102 @@
+{
+  "project": "The Vision Procurement Marketplace",
+  "status": "visual demo assets; product images illustrative",
+  "assets": [
+    {
+      "file": "categoria-agricola.webp",
+      "path": "/images/marketplace/categoria-agricola.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-automovel.webp",
+      "path": "/images/marketplace/categoria-automovel.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-construcao.webp",
+      "path": "/images/marketplace/categoria-construcao.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-electronicos.webp",
+      "path": "/images/marketplace/categoria-electronicos.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-embalagens.webp",
+      "path": "/images/marketplace/categoria-embalagens.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-industria.webp",
+      "path": "/images/marketplace/categoria-industria.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-mobiliario.webp",
+      "path": "/images/marketplace/categoria-mobiliario.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "categoria-vestuario.webp",
+      "path": "/images/marketplace/categoria-vestuario.webp",
+      "purpose": "Category"
+    },
+    {
+      "file": "footer-port.webp",
+      "path": "/images/marketplace/footer-port.webp",
+      "purpose": "Footer"
+    },
+    {
+      "file": "hero-alternative-light.webp",
+      "path": "/images/marketplace/hero-alternative-light.webp",
+      "purpose": "Hero"
+    },
+    {
+      "file": "hero-marketplace.webp",
+      "path": "/images/marketplace/hero-marketplace.webp",
+      "purpose": "Hero"
+    },
+    {
+      "file": "logo-original-referencia.png",
+      "path": "/images/marketplace/logo-original-referencia.png",
+      "purpose": "Logo reference"
+    },
+    {
+      "file": "procurement-banner.webp",
+      "path": "/images/marketplace/procurement-banner.webp",
+      "purpose": "Procurement banner"
+    },
+    {
+      "file": "produto-cadeira.webp",
+      "path": "/images/marketplace/produto-cadeira.webp",
+      "purpose": "Product"
+    },
+    {
+      "file": "produto-cnc.webp",
+      "path": "/images/marketplace/produto-cnc.webp",
+      "purpose": "Product"
+    },
+    {
+      "file": "produto-contentor.webp",
+      "path": "/images/marketplace/produto-contentor.webp",
+      "purpose": "Product"
+    },
+    {
+      "file": "produto-gerador.webp",
+      "path": "/images/marketplace/produto-gerador.webp",
+      "purpose": "Product"
+    },
+    {
+      "file": "produto-painel-solar.webp",
+      "path": "/images/marketplace/produto-painel-solar.webp",
+      "purpose": "Product"
+    },
+    {
+      "file": "produto-portatil.webp",
+      "path": "/images/marketplace/produto-portatil.webp",
+      "purpose": "Product"
+    }
+  ],
+  "notice": "The listed product imagery is illustrative. Do not imply supplier availability, final prices, or confirmed stock. Prefer the existing approved original brand logo in the real repository."
+}
