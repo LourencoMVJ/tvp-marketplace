@@ -24,7 +24,7 @@ export function HowItWorks() {
         <ol className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {steps.map(({ icon: Icon, title, text }, i) => (
             <li key={title} className="text-center">
-              <div className="flex items-center justify-center gap-2 text-gold-hover">
+              <div className="flex items-center justify-center gap-2 text-gold-text">
                 <Icon aria-hidden className="size-7" />
                 <span className="text-xl font-bold">{String(i + 1).padStart(2, "0")}</span>
               </div>

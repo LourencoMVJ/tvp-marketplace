@@ -20,7 +20,7 @@ export function ProductCard({ product }: { product: Product }) {
         />
       </div>
       <h3 className="mt-3 text-sm font-semibold leading-snug text-graphite-deep">{product.title}</h3>
-      <span className="mt-2 w-fit rounded-md bg-gold/15 px-2 py-0.5 text-[11px] font-medium text-gold-hover">{product.mode}</span>
+      <span className="mt-2 w-fit rounded-md bg-gold/15 px-2 py-0.5 text-[11px] font-medium text-gold-text">{product.mode}</span>
       <p className="mt-2 text-xs text-muted">{product.priceNote}</p>
       <Link
         href={isQuote ? ROUTES.procurement : `/catalogo?q=${encodeURIComponent(product.title)}`}

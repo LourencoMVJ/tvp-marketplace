@@ -11,6 +11,10 @@
   --ink: #202124;
   --muted: #676761;
   --line: #dedad3;
+  /* Texto pequeno em dourado: contraste AA (>= 4.5:1) sobre base, branco e champagne. */
+  --gold-text: #775b1e;
+  --hero-from: #f1e7dc;
+  --hero-to: #e7d6c4;
 }
 
 @theme inline {
@@ -23,6 +27,9 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-line: var(--line);
+  --color-gold-text: var(--gold-text);
+  --color-hero-from: var(--hero-from);
+  --color-hero-to: var(--hero-to);
   --font-sans: var(--font-jakarta), system-ui, sans-serif;
 }
 
@@ -38,7 +45,7 @@ body { background: var(--base); color: var(--ink); font-family: var(--font-sans)
 
 .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
 .card-lift:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(34,35,37,.12); }
-.img-zoom img { transition: transform .4s ease; }
+.img-zoom img { transition: transform .3s ease; }
 .card-lift:hover .img-zoom img { transform: scale(1.04); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -46,4 +53,14 @@ body { background: var(--base); color: var(--ink); font-family: var(--font-sans)
   .card-lift, .img-zoom img { transition: none; }
   .card-lift:hover { transform: none; }
   .card-lift:hover .img-zoom img { transform: none; }
+}
+
+@keyframes hero-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.hero-enter { animation: hero-enter .3s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .hero-enter { animation: none; } }
+
+/* Miniaturas recortadas de uma prancha: esbate as margens para os cortes não ficarem visíveis. */
+.cat-thumb {
+  -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 70%, transparent 100%);
 }

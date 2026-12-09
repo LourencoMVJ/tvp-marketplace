@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CategoryHero } from "@/components/CategoryHero";
 import { MarketplaceFooter } from "@/components/MarketplaceFooter";
 import { MarketplaceHeader } from "@/components/MarketplaceHeader";
 import { ProductCard } from "@/components/ProductCard";
@@ -15,12 +16,16 @@ export default async function CatalogPage({
 }) {
   const { q = "", categoria = "" } = await searchParams;
   const results = searchProducts(q, categoria);
+  const activeCategory = categories.find((c) => c.slug === categoria);
+  const hasHero = Boolean(activeCategory?.hero);
 
   return (
     <>
       <MarketplaceHeader />
-      <main className="mx-auto min-h-[50vh] max-w-[1440px] px-4 py-8 lg:px-8">
-        <h1 className="text-2xl font-bold text-graphite-deep">Catálogo</h1>
+      <main>
+        {activeCategory && <CategoryHero category={activeCategory} />}
+        <div id="produtos" className="mx-auto min-h-[50vh] max-w-[1440px] scroll-mt-4 px-4 py-8 lg:px-8">
+        {hasHero ? null : <h1 className="text-2xl font-bold text-graphite-deep">Catálogo</h1>}
         <ul className="mt-4 flex flex-wrap gap-2" aria-label="Filtrar por categoria">
           {[{ slug: "", label: "Todas" }, ...categories].map((c) => (
             <li key={c.slug}>
@@ -49,6 +54,7 @@ export default async function CatalogPage({
             </Link>
           </div>
         )}
+        </div>
       </main>
       <MarketplaceFooter />
     </>

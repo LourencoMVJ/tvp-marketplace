@@ -14,11 +14,11 @@ export function CategoryCarousel() {
           <li key={c.slug} className="w-[132px] shrink-0 lg:w-auto">
             <Link
               href={catalogHref({ categoria: c.slug })}
-              className="card-lift flex aspect-square flex-col items-center justify-between rounded-2xl border border-line bg-white p-3 text-center"
+              className="card-lift flex aspect-square flex-col items-center justify-between rounded-2xl border border-line bg-white p-2 text-center"
             >
               <span className="img-zoom relative block w-full flex-1">
                 {c.image ? (
-                  <Image src={c.image} alt="" fill sizes="132px" className="object-contain" />
+                  <Image src={c.image} alt="" fill sizes="132px" className="cat-thumb object-contain" />
                 ) : (
                   <Ellipsis aria-hidden className="absolute inset-0 m-auto size-8 text-muted" />
                 )}

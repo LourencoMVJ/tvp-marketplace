@@ -2,11 +2,22 @@ export type CategorySlug =
   | "industria" | "electronicos" | "construcao" | "vestuario" | "automovel"
   | "mobiliario" | "embalagens" | "agricola" | "outros";
 
+/** Hero editorial de uma categoria. A imagem é só fundo: todo o texto é HTML. */
+export interface CategoryHeroData {
+  image: string;
+  title: string;
+  subtitle: string;
+  /** object-position no desktop (a composição de produtos está sempre à direita). */
+  objectPosition?: string;
+}
+
 export interface Category {
   slug: CategorySlug;
   label: string;
   navLabel: string;
   image?: string;
+  /** Só definir quando existir hero individual aprovada. */
+  hero?: CategoryHeroData;
 }
 
 export type OrderMode = "Por encomenda" | "Sob cotação";

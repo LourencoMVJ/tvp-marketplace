@@ -1,8 +1,9 @@
+import { categoryHeroes } from "./category-heroes";
 import type { Category } from "./types";
 
 const img = (f: string) => `/images/marketplace/${f}`;
 
-export const categories: Category[] = [
+const base: Category[] = [
   { slug: "industria", label: "Equipamentos industriais", navLabel: "Máquinas e Equipamentos", image: img("categoria-industria.webp") },
   { slug: "electronicos", label: "Electrónicos e acessórios", navLabel: "Electrónicos", image: img("categoria-electronicos.webp") },
   { slug: "construcao", label: "Materiais de construção", navLabel: "Construção", image: img("categoria-construcao.webp") },
@@ -13,3 +14,5 @@ export const categories: Category[] = [
   { slug: "agricola", label: "Equipamento agrícola", navLabel: "Agrícola", image: img("categoria-agricola.webp") },
   { slug: "outros", label: "Outros produtos", navLabel: "Outros" },
 ];
+
+export const categories: Category[] = base.map((c) => ({ ...c, hero: categoryHeroes[c.slug] }));
