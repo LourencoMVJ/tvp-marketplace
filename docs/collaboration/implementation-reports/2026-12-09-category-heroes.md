@@ -38,3 +38,6 @@ Pranchas de referência (não usadas como hero): `referencias/heroes/prancha-*.p
 - As miniaturas de categoria continuam a ser recortes de prancha: substituir por fotos individuais.
 - Contraste do dourado de botões/ícones não alterado; logótipo oficial ainda pendente.
 - Sem testes automatizados.
+
+## Actualização: heroes com a composição do card principal da home
+Por pedido do Product Owner, `CategoryHero` passou a espelhar o card da home: mesmo contentor (max 1440, `rounded-xl`), imagem a toda a largura como fundo em todos os breakpoints, gradiente graphite à esquerda, título (36/48 px) e subtítulo (16 px) brancos em HTML, sem eyebrow nem botões. Altura medida: ~236 px a 1440 (igual à home). Consequência: com proporção ~5,9:1 as imagens (2:1) são recortadas na vertical (`object-position: right 65%`); os produtos ficam visíveis mas com topos cortados. Se for preferível não cortar, voltar à proporção da imagem (commit anterior).
