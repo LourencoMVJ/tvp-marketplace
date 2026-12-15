@@ -1,9 +1,11 @@
-import { Headset, User } from "lucide-react";
+import { User } from "lucide-react";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ROUTES } from "@/lib/routes";
 import { CategoryNav } from "./CategoryNav";
 import { Logo } from "./Logo";
+import { PreferenceToggles } from "./PreferenceToggles";
+import { T } from "./T";
 import { SearchBar } from "./SearchBar";
 
 const SEARCH_PLACEHOLDER = "Pesquise produtos, categorias ou referências...";
@@ -19,13 +21,11 @@ export function MarketplaceHeader() {
           <span className="hidden border-l border-line pl-4 text-sm font-semibold text-graphite lg:block">Marketplace</span>
         </div>
         <SearchBar variant="pill" placeholder={SEARCH_PLACEHOLDER} className="hidden md:flex" />
-        <nav aria-label="Conta e apoio" className="flex items-center justify-end gap-5 text-xs text-ink">
-          <Link href={ROUTES.support} className="hidden items-center gap-2 hover:text-gold-text xl:flex">
-            <Headset aria-hidden className="size-5" /> Apoio e Contactos
-          </Link>
+        <nav aria-label="Conta e apoio" className="flex items-center justify-end gap-4 text-xs text-ink">
+          <PreferenceToggles />
           <Link href={ROUTES.login} className="flex items-center gap-2 hover:text-gold-text">
             <User aria-hidden className="size-6" />
-            <span className="hidden leading-tight sm:block">Entrar<br />Criar conta</span>
+            <span className="hidden leading-tight sm:block"><T>Entrar</T><br /><T>Criar conta</T></span>
           </Link>
         </nav>
       </div>

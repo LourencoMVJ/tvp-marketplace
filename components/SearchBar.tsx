@@ -4,6 +4,7 @@ import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { catalogHref } from "@/lib/routes";
+import { useT } from "./PreferencesProvider";
 
 interface SearchBarProps {
   placeholder: string;
@@ -14,6 +15,7 @@ interface SearchBarProps {
 }
 
 export function SearchBar({ placeholder, buttonLabel, initial = "", className = "", variant = "box" }: SearchBarProps) {
+  const t = useT();
   const router = useRouter();
   const [value, setValue] = useState(initial);
 
@@ -35,8 +37,8 @@ export function SearchBar({ placeholder, buttonLabel, initial = "", className = 
         type="search"
         value={value}
         onChange={(e) => setValue(e.target.value)}
-        placeholder={placeholder}
-        aria-label="Pesquisar produtos"
+        placeholder={t(placeholder)}
+        aria-label={t("Pesquisar produtos")}
         className={`h-10 min-w-0 flex-1 bg-transparent px-1 text-sm text-ink outline-none placeholder:text-muted`}
       />
       {buttonLabel ? (
@@ -44,7 +46,7 @@ export function SearchBar({ placeholder, buttonLabel, initial = "", className = 
           {buttonLabel}
         </button>
       ) : (
-        <button type="submit" className="sr-only">Pesquisar</button>
+        <button type="submit" className="sr-only">{t("Pesquisar")}</button>
       )}
     </form>
   );
