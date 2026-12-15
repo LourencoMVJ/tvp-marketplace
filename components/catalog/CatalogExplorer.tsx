@@ -10,6 +10,7 @@ import { ROUTES, catalogHref } from "@/lib/routes";
 import { ORDER_MODES, SORT_OPTIONS, filterProducts, sortProducts, splitList } from "@/lib/search";
 import { useT } from "../PreferencesProvider";
 import { CatalogToolbar } from "./CatalogToolbar";
+import { useDefaultGridSize } from "./useDefaultGridSize";
 
 /** Produtos mostrados à partida e a cada clique em "Ver mais" (30 divide por 2, 3, 5 e 6 colunas). */
 const PAGE_SIZE = 30;
@@ -23,6 +24,7 @@ const GRID_SIZES: Record<string, string> = {
 /** Filtra, ordena e muda de vista no cliente: o URL é actualizado sem pedir nada ao servidor. */
 export function CatalogExplorer() {
   const t = useT();
+  const defaultSize = useDefaultGridSize();
   const params = useSearchParams();
   const query = useMemo(
     () => ({
@@ -70,8 +72,8 @@ export function CatalogExplorer() {
   const hasHero = Boolean(activeCategory?.hero);
   const isOverview = !q && !categoria && !query.modo && !ordem;
   const isList = query.vista === "lista";
-  const gridClass = isList ? "grid-cols-1 gap-3 lg:grid-cols-2" : (GRID_SIZES[query.tamanho] ?? GRID_SIZES.media);
-  const cardVariant = !isList && query.tamanho === "pequena" ? "compact" : "standard";
+  const gridClass = isList ? "grid-cols-1 gap-3 lg:grid-cols-2" : (GRID_SIZES[query.tamanho || defaultSize] ?? GRID_SIZES.media);
+  const cardVariant = !isList && (query.tamanho || defaultSize) === "pequena" ? "compact" : "standard";
   const layout = isList ? "list" : "grid";
 
   return (

@@ -4,6 +4,7 @@ import { LayoutGrid, List, Search, X } from "lucide-react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { useT } from "../PreferencesProvider";
+import { useDefaultGridSize } from "./useDefaultGridSize";
 import { FilterPopover, type FilterOption } from "./FilterPopover";
 
 interface CatalogToolbarProps {
@@ -18,6 +19,7 @@ const split = (v: string | null) => (v ? v.split(",").filter(Boolean) : []);
 /** Barra de pesquisa e filtros lado a lado, com chips removíveis (padrão da lista de tickets). */
 export function CatalogToolbar({ total, categoryOptions, modeOptions, sortOptions }: CatalogToolbarProps) {
   const t = useT();
+  const defaultSize = useDefaultGridSize();
   const pathname = usePathname();
   const params = useSearchParams();
   const urlQ = params.get("q") ?? "";
@@ -29,7 +31,7 @@ export function CatalogToolbar({ total, categoryOptions, modeOptions, sortOption
   const modos = split(params.get("modo"));
   const ordem = params.get("ordem") ?? "relevancia";
   const vista = params.get("vista") === "lista" ? "lista" : "grelha";
-  const tamanho = params.get("tamanho") ?? "media";
+  const tamanho = params.get("tamanho") ?? defaultSize;
 
   const push = (next: URLSearchParams) => {
     const qs = next.toString();
@@ -106,7 +108,7 @@ export function CatalogToolbar({ total, categoryOptions, modeOptions, sortOption
                 title={t(title)}
                 aria-label={t(title)}
                 aria-pressed={tamanho === id}
-                onClick={() => set("tamanho", id === "media" ? [] : [id])}
+                onClick={() => set("tamanho", id === defaultSize ? [] : [id])}
                 className={`h-8 w-8 rounded-full text-xs font-bold ${tamanho === id ? "bg-[#292a28] text-white" : "text-[#292a28] hover:bg-[var(--surface-page)]"}`}
               >
                 {text}

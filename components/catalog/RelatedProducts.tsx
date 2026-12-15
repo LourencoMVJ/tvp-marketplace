@@ -18,7 +18,7 @@ export function RelatedProducts({ products }: { products: Product[] }) {
   return (
     <section aria-labelledby="related-title" className="mt-14">
       <h2 id="related-title" className="text-xl font-bold text-[#25282d]">{t("Também poderá interessar-lhe")}</h2>
-      <ul className="mt-5 grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
+      <ul className="mt-5 grid grid-cols-2 gap-4 md:grid-cols-4">
         {products.slice(0, visible).map((p) => (
           <li key={p.id}><ProductCard product={p} /></li>
         ))}
