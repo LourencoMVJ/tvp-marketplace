@@ -2,6 +2,7 @@ export const ROUTES = {
   home: "/",
   catalog: "/catalogo",
   procurement: "/procurement",
+  suppliers: "/fornecedores",
   howItWorks: "/#como-funciona",
   login: "/info/entrar",
   support: "/info/contactos",
