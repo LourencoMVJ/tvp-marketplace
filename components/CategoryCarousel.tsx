@@ -1,4 +1,4 @@
-import { Ellipsis } from "lucide-react";
+import { Smartphone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { categories } from "@/data/categories";
@@ -13,14 +13,14 @@ export function CategoryCarousel() {
         {categories.map((c) => (
           <li key={c.slug} className="w-[132px] shrink-0 lg:w-auto">
             <Link
-              href={catalogHref({ categoria: c.slug })}
+              href={c.href ?? catalogHref({ categoria: c.slug })}
               className="flex aspect-square flex-col rounded-2xl border border-line bg-white p-2 text-center"
             >
               <span className="relative block w-full flex-1 overflow-hidden rounded-xl bg-white">
                 {c.image ? (
                   <Image src={c.image} alt="" fill sizes="160px" className="object-cover" />
                 ) : (
-                  <Ellipsis aria-hidden className="absolute inset-0 m-auto size-8 text-muted" />
+                  <Smartphone aria-hidden className="absolute inset-0 m-auto size-10 text-gold-text" />
                 )}
               </span>
               <span className="flex min-h-9 items-center justify-center px-1 pt-1.5 text-xs font-semibold leading-tight text-ink">{c.label}</span>
