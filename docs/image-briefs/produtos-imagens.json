@@ -1,0 +1,264 @@
+{
+  "versão": 1,
+  "projecto": "tvp-marketplace",
+  "estilo_global": {
+    "propósito": "Fotografias de produto ilustrativas para o marketplace The Vision Procurement (China para Moçambique). Aparecem em cards quadrados e na página de produto.",
+    "estilo": "Fotografia de estúdio de e-commerce, fotorrealista, nitidez total, cores fiéis e naturais, sem aspecto de ilustração, render 3D ou desenho.",
+    "fundo": "Branco puro e contínuo (#FFFFFF), sem gradiente, sem horizonte visível, sem textura, sem vinhetas. Os 4 cantos da imagem têm de ser exactamente #FFFFFF para o fundo se fundir com o cartão.",
+    "sombra": "Sombra de contacto suave e curta mesmo por baixo do produto (cinzento muito claro, opacidade até 18%), sem reflexo de espelho, sem sombra projectada longa.",
+    "iluminação": "Luz de estúdio suave e difusa vinda de cima e da frente à esquerda, com luz de preenchimento; realces controlados, sem brilhos estourados; sem cor ambiente colorida.",
+    "enquadramento": "Produto centrado, inteiro e sem cortes, a ocupar cerca de 75% da largura ou da altura (o que for maior), com margem branca generosa e uniforme à volta.",
+    "formato": {
+      "proporção": "1:1",
+      "tamanho_px": "1600x1600",
+      "ficheiro": "PNG sem transparência (fundo branco real, não alfa)",
+      "espaço_de_cor": "sRGB"
+    },
+    "negativo": [
+      "texto",
+      "letras",
+      "números legíveis",
+      "logótipos de marcas reais",
+      "marcas de água",
+      "molduras",
+      "pessoas",
+      "mãos",
+      "animais",
+      "cenários ou ambientes",
+      "adereços decorativos",
+      "reflexos de espelho",
+      "fundos coloridos ou cinzentos",
+      "vários ângulos na mesma imagem",
+      "desenho ou ilustração",
+      "aspecto de render 3D"
+    ],
+    "regras_de_marca": "Produtos genéricos, sem marcas reais nem logótipos reconhecíveis. Onde seria natural haver marca, deixar a superfície lisa ou com um rótulo em branco sem texto.",
+    "consistência": "Todas as imagens com a mesma luz, o mesmo nível de contraste, a mesma escala visual e o mesmo ângulo de câmara aproximado (3/4 elevado ligeiramente, câmara a cerca de 15 graus acima do plano, lente de 85 mm), para a grelha parecer uma só colecção."
+  },
+  "produtos": [
+    {
+      "id": "tenis-desportivos-unissexo",
+      "titulo": "Ténis desportivos unissexo",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/tenis-desportivos-unissexo.png",
+      "vista": "vista 3/4 elevada, par sobreposto",
+      "descricao": "Um par de ténis de corrida/lifestyle em tecido técnico respirável (mesh) branco com painéis cinzentos e detalhes em cinzento-escuro, sola de borracha branca com camada intermédia de espuma, atacadores brancos achatados, língua acolchoada, sem logótipo. Os dois ténis na mesma imagem: o da frente em vista 3/4 pelo exterior, o de trás ligeiramente rodado a mostrar o interior e parte da sola."
+    },
+    {
+      "id": "botas-de-seguranca-com-biqueira-de-aco",
+      "titulo": "Botas de segurança com biqueira de aço",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/botas-de-seguranca-com-biqueira-de-aco.png",
+      "vista": "3/4 lateral, par",
+      "descricao": "Um par de botas de trabalho em couro castanho-escuro encerado, cano a meio da canela, biqueira reforçada com costura visível, 6 pares de ilhós metálicos e atacadores pretos, língua acolchoada, sola grossa de borracha preta com ranhuras antiderrapantes, costuras reforçadas em linha dupla, sem logótipo. Uma bota em vista lateral 3/4 e a outra atrás, ligeiramente rodada, a mostrar a sola."
+    },
+    {
+      "id": "fardamento-profissional-conjunto",
+      "titulo": "Fardamento profissional (conjunto)",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/fardamento-profissional-conjunto.png",
+      "vista": "vista frontal ligeiramente elevada, peças em pilha",
+      "descricao": "Conjunto de fardamento de trabalho em azul-marinho: casaco com fecho frontal e dois bolsos de peito, e calças a condizer com bolsos laterais, dobrados com cuidado e dispostos em pilha limpa ou pendurados em cabide invisível; faixas reflectoras cinzentas finas nos braços e nas pernas; costuras duplas, botões de pressão pretos, sem logótipo nem nome bordado."
+    },
+    {
+      "id": "jaqueta-impermeavel-de-trabalho",
+      "titulo": "Jaqueta impermeável de trabalho",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/jaqueta-impermeavel-de-trabalho.png",
+      "vista": "frontal, ghost mannequin",
+      "descricao": "Jaqueta impermeável de trabalho em amarelo-segurança com painéis cinzentos nos ombros, capuz recolhido atrás do pescoço, fecho frontal de plástico com aba de cobertura, bolsos laterais com aba, punhos ajustáveis com velcro, faixas reflectoras prateadas horizontais no peito e nas mangas, tecido com aspecto de poliéster revestido. Sem logótipo. Apresentada em manequim invisível (efeito 'ghost mannequin'), de frente, com o volume natural do vestuário."
+    },
+    {
+      "id": "camisetas-de-algodao-em-lote",
+      "titulo": "Camisetas de algodão em lote",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/camisetas-de-algodao-em-lote.png",
+      "vista": "frontal ligeiramente elevada, pilha",
+      "descricao": "Pilha ordenada de 6 camisetas de algodão de manga curta dobradas, em cores lisas: branco, preto, cinzento-mesclado, azul-marinho, verde-floresta e bordô, empilhadas em camadas com as golas visíveis na frente. Algodão de gramagem média com textura de tecido ligeiramente visível, bainhas e golas de canelado, sem estampados, etiquetas nem logótipos."
+    },
+    {
+      "id": "sandalias-de-borracha",
+      "titulo": "Sandálias de borracha",
+      "categoria": "vestuario",
+      "saida": "public/images/marketplace/produtos/sandalias-de-borracha.png",
+      "vista": "3/4 elevada, par",
+      "descricao": "Um par de sandálias de borracha tipo chinelo com tira em Y, em borracha preta com sola interior cinzento-escuro texturada para o pé, sola exterior com relevo antiderrapante, tiras largas e flexíveis fixas por pinos. Uma sandália em vista 3/4 pelo lado e a outra deitada atrás, a mostrar a sola. Sem logótipo."
+    },
+    {
+      "id": "pastilhas-de-travao-conjunto",
+      "titulo": "Pastilhas de travão (conjunto)",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/pastilhas-de-travao-conjunto.png",
+      "vista": "vista superior inclinada, leque",
+      "descricao": "Conjunto de 4 pastilhas de travão de disco para automóvel dispostas em leque ligeiramente sobreposto: placa de apoio em aço cinzento com orifícios e mola, material de fricção cinzento-escuro a preto com ranhuras centrais e chanfros nas bordas, e duas molas anti-ruído de aço inox ao lado. Metal escovado e material de fricção mate, sem textos gravados nem logótipos."
+    },
+    {
+      "id": "amortecedores-dianteiros",
+      "titulo": "Amortecedores dianteiros",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/amortecedores-dianteiros.png",
+      "vista": "vertical, par em dois planos",
+      "descricao": "Dois amortecedores dianteiros de automóvel (conjunto mola e amortecedor): barra cromada brilhante a sair do corpo cilíndrico preto mate, fole de protecção preto ondulado, batente superior de borracha e prato superior em aço, e mola helicoidal de aço pintada de vermelho-escuro. Um em pé em primeiro plano e o outro ligeiramente atrás e deslocado. Sem rótulos nem texto."
+    },
+    {
+      "id": "filtros-de-oleo-em-lote",
+      "titulo": "Filtros de óleo em lote",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/filtros-de-oleo-em-lote.png",
+      "vista": "3/4 elevada, grupo de 4",
+      "descricao": "Quatro filtros de óleo cilíndricos de automóvel dispostos em dois planos (dois à frente, dois atrás): corpo de chapa metálica pintada em azul-escuro com tampa inferior prateada serrilhada, rosca central visível num dos filtros virado de lado, junta de borracha preta. Superfície lisa sem rótulo, sem texto, sem logótipo."
+    },
+    {
+      "id": "bateria-automovel-70-ah",
+      "titulo": "Bateria automóvel 70 Ah",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/bateria-automovel-70-ah.png",
+      "vista": "3/4 pelo canto",
+      "descricao": "Bateria de chumbo-ácido para automóvel, caixa rectangular de polipropileno preto com tampa preta e topo com pequenos orifícios de ventilação, dois terminais de chumbo (positivo e negativo) com tampas de plástico vermelha e preta, pega de transporte dobrável no topo, rótulo frontal em branco, liso e sem texto, apenas com faixas de cor cinzenta. Vista 3/4 pelo canto, mostrando frente e topo."
+    },
+    {
+      "id": "farois-led-universais",
+      "titulo": "Faróis LED universais",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/farois-led-universais.png",
+      "vista": "par: frontal e rodado 45 graus",
+      "descricao": "Par de faróis redondos universais de 7 polegadas, de dois lados da imagem: refletor cromado, lente transparente com módulo LED branco-frio com anel de luz diurna ('halo') branco aceso, aro preto mate em plástico/alumínio e dissipador traseiro de alumínio com aletas visível no que está virado de lado. Um farol de frente, outro rodado 45 graus."
+    },
+    {
+      "id": "jantes-de-liga-17",
+      "titulo": "Jantes de liga 17 polegadas",
+      "categoria": "automovel",
+      "saida": "public/images/marketplace/produtos/jantes-de-liga-17.png",
+      "vista": "3/4 frontal, sem pneu",
+      "descricao": "Uma jante de liga leve de 17 polegadas, de 5 raios duplos, acabamento prateado escovado com aro polido, orifício central e 5 furos de fixação, vista frontal ligeiramente rodada (3/4) a mostrar a profundidade do aro, sem pneu, sem tampa central com logótipo, sem texto."
+    },
+    {
+      "id": "caixas-de-cartao-canelado",
+      "titulo": "Caixas de cartão canelado",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/caixas-de-cartao-canelado.png",
+      "vista": "3/4 elevada, pilha de 5",
+      "descricao": "Pilha de 5 caixas de cartão canelado castanho (kraft) de tamanhos diferentes (grande, média e pequena), fechadas com fita-cola castanha, abas unidas ao centro, canelado visível nas arestas, algumas arestas ligeiramente desgastadas de forma natural; sem texto, sem setas, sem símbolos impressos."
+    },
+    {
+      "id": "sacos-de-papel-personalizados",
+      "titulo": "Sacos de papel personalizados",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/sacos-de-papel-personalizados.png",
+      "vista": "3/4 frontal, grupo de 3",
+      "descricao": "Três sacos de papel com asas de corda, em tamanhos diferentes, lado a lado em ligeiro desfasamento: papel kraft castanho claro com fundo plano e dobras laterais visíveis, asas de cordão de algodão torcido a condizer. Superfície lisa e limpa, sem qualquer impressão, para depois se personalizar."
+    },
+    {
+      "id": "fita-cola-de-embalagem-cartao",
+      "titulo": "Fita-cola de embalagem (cartão)",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/fita-cola-de-embalagem-cartao.png",
+      "vista": "3/4 elevada, 3+1 rolos",
+      "descricao": "Três rolos de fita-cola de embalagem castanha (BOPP) empilhados em pirâmide, mais um rolo deitado à frente com uma ponta da fita levantada em curva; núcleo de cartão castanho visível nas laterais, aspecto translúcido e ligeiramente brilhante da fita, sem texto nem impressão."
+    },
+    {
+      "id": "pelicula-extensivel-industrial",
+      "titulo": "Película extensível industrial",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/pelicula-extensivel-industrial.png",
+      "vista": "3/4 elevada, 2 rolos",
+      "descricao": "Dois rolos grandes de película extensível transparente (stretch film) em pé sobre um núcleo de cartão castanho de 5 cm, com a película a envolver o núcleo em camadas visíveis, brilho plástico transparente e leves pregas; uma ponta solta a pender em curva suave. Um rolo em pé, outro deitado atrás. Sem texto, sem etiquetas."
+    },
+    {
+      "id": "frascos-de-plastico-pet",
+      "titulo": "Frascos de plástico PET",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/frascos-de-plastico-pet.png",
+      "vista": "3/4 frontal, grupo escalonado",
+      "descricao": "Grupo de 5 frascos de plástico PET transparentes de tamanhos e formas diferentes (cilíndrico alto de 500 ml, cilíndrico de 250 ml, quadrado de 100 ml, de boca larga de 150 ml), com tampas de rosca em branco, preto e azul-claro, vazios e limpos; reflexos suaves, sem rótulos, sem texto, sem líquido."
+    },
+    {
+      "id": "brindes-promocionais-com-logotipo",
+      "titulo": "Brindes promocionais com logótipo",
+      "categoria": "embalagens",
+      "saida": "public/images/marketplace/produtos/brindes-promocionais-com-logotipo.png",
+      "vista": "3/4 elevada, grupo de 5",
+      "descricao": "Conjunto de brindes promocionais lisos, sem logótipo, dispostos juntos: uma caneca de cerâmica branca, uma esferográfica metálica preta com clipe, um bloco de notas de capa dura preta com elástico, um porta-chaves de metal quadrado liso e uma garrafa de água de aço inox cinzento-escuro; todos em branco e neutros, com espaço liso onde iria o logótipo, sem qualquer texto ou marca."
+    },
+    {
+      "id": "motocultivador-a-gasolina",
+      "titulo": "Motocultivador a gasolina",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/motocultivador-a-gasolina.png",
+      "vista": "3/4 elevada, frente-direita",
+      "descricao": "Motocultivador agrícola pequeno a gasolina: motor compacto vermelho com tampa de depósito e arranque manual visíveis, caixa de transmissão cinzenta, guiador em T preto com punhos de borracha e alavancas, e quatro enxadas rotativas de aço pintadas de cinzento-escuro/prata na frente, num eixo transversal; rodas de transporte pequenas. Sem marca nem texto."
+    },
+    {
+      "id": "bomba-de-rega-solar",
+      "titulo": "Bomba de rega solar",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/bomba-de-rega-solar.png",
+      "vista": "3/4 elevada, conjunto completo",
+      "descricao": "Conjunto de bomba de rega solar: um painel solar monocristalino de moldura em alumínio (azul-escuro com grelha de células), apoiado numa estrutura de metal e ligado por cabo preto a uma bomba de água compacta de corpo azul e cinzento com tubagens de PVC azul e entrada/saída roscadas, mais uma caixa de controlo pequena em cinzento claro, sem ecrã com texto."
+    },
+    {
+      "id": "pulverizador-agricola-20-l",
+      "titulo": "Pulverizador agrícola 20 L",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/pulverizador-agricola-20-l.png",
+      "vista": "3/4 lateral, em pé",
+      "descricao": "Pulverizador agrícola de mochila de 20 litros: depósito de polietileno verde com tampa de enchimento amarela e escala de nível vazia (sem números), alças acolchoadas pretas e alavanca de bomba lateral preta, mangueira preta flexível com lança de latão e bico cónico, pega com gatilho amarela; tudo limpo e novo, sem textos nem logótipos. Em pé, visto de 3/4 lateral, com a lança encostada ao lado."
+    },
+    {
+      "id": "debulhadora-de-milho",
+      "titulo": "Debulhadora de milho",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/debulhadora-de-milho.png",
+      "vista": "3/4 elevada, lado da saída",
+      "descricao": "Debulhadora de milho eléctrica de pequeno porte: corpo em chapa pintada de verde com funil de alimentação em forma de tremonha larga em cima, saída lateral inclinada para o grão, motor eléctrico preto/cinzento numa das extremidades, pés/estrutura de tubo de aço e rodas pequenas de transporte; sem marca, sem texto."
+    },
+    {
+      "id": "kit-de-rega-gota-a-gota",
+      "titulo": "Kit de rega gota a gota",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/kit-de-rega-gota-a-gota.png",
+      "vista": "vista superior inclinada, kit disposto",
+      "descricao": "Kit de rega gota a gota organizado em primeiro plano: um rolo de tubo preto de polietileno com gotejadores integrados, um rolo menor de mangueira de distribuição, um filtro de rede branco/verde, um regulador de pressão cinzento, uma dúzia de conectores, tês, tampas finais e estacas pretas dispostos em ordem à frente e dois gotejadores soltos em destaque. Sem embalagens impressas, sem texto."
+    },
+    {
+      "id": "estufa-tipo-tunel",
+      "titulo": "Estufa tipo túnel",
+      "categoria": "agricola",
+      "saida": "public/images/marketplace/produtos/estufa-tipo-tunel.png",
+      "vista": "3/4 elevada, lado da porta",
+      "descricao": "Pequena estufa tipo túnel (modelo miniatura, produto fotografado inteiro): estrutura de arcos tubulares de aço galvanizado prateado coberta por filme plástico transparente leitoso esticado, porta frontal em semicírculo com fecho de correr aberto uns centímetros a mostrar o interior vazio, base com varões de fixação. Sem plantas, sem terreno, sem fundo de jardim: assente em fundo branco puro."
+    },
+    {
+      "id": "secretaria-de-escritorio-com-gavetas",
+      "titulo": "Secretária de escritório com gavetas",
+      "categoria": "mobiliario",
+      "saida": "public/images/marketplace/produtos/secretaria-de-escritorio-com-gavetas.png",
+      "vista": "3/4 frontal elevada",
+      "descricao": "Secretária de escritório rectangular em tampo de melamina cor carvalho claro com bordas lisas, estrutura de pernas metálicas pretas finas, e um bloco fixo de 3 gavetas à direita com frentes lisas na mesma cor e puxadores metálicos pretos embutidos; vazia, sem objectos, sem candeeiro, sem computador, sem cadeira. Vista 3/4 frontal ligeiramente elevada."
+    },
+    {
+      "id": "estante-metalica-industrial",
+      "titulo": "Estante metálica industrial",
+      "categoria": "mobiliario",
+      "saida": "public/images/marketplace/produtos/estante-metalica-industrial.png",
+      "vista": "3/4 frontal, vazia",
+      "descricao": "Estante metálica industrial de 5 prateleiras de aço, montantes de cantoneira ranhurada em azul-escuro e prateleiras em cinzento claro com rebordo frontal, estrutura rígida e vazia, sem caixas nem objectos; parafusos e furos visíveis nos montantes, sapatas niveladoras pretas na base; vista 3/4 frontal."
+    },
+    {
+      "id": "router-wi-fi-6-de-longo-alcance",
+      "titulo": "Router Wi-Fi 6 de longo alcance",
+      "categoria": "electronicos",
+      "saida": "public/images/marketplace/produtos/router-wi-fi-6-de-longo-alcance.png",
+      "vista": "3/4 elevada, traseira e lateral",
+      "descricao": "Router Wi-Fi 6 doméstico/pequeno escritório: corpo rectangular em plástico branco ou preto mate com acabamento fosco, 4 antenas externas articuladas viradas para cima em ligeiro ângulo, fila de LEDs de estado discretos acesos a azul-claro na frente, portas Ethernet pretas visíveis na traseira numa vista 3/4 posterior-lateral, cabo de alimentação enrolado ao lado; sem logótipo nem texto de painel."
+    },
+    {
+      "id": "camaras-de-videovigilancia-ip",
+      "titulo": "Câmaras de videovigilância IP",
+      "categoria": "electronicos",
+      "saida": "public/images/marketplace/produtos/camaras-de-videovigilancia-ip.png",
+      "vista": "3/4 elevada, 2 câmaras",
+      "descricao": "Duas câmaras de videovigilância IP em plano diferente: uma câmara bullet (cilíndrica) em branco com suporte de parede e viseira, e uma câmara dome (cúpula) em branco a preto com lente escura sob cúpula translúcida, ambas com cabo curto saindo do suporte; lentes escuras reflectoras sem reflexos de pessoas, sem logótipo nem texto."
+    }
+  ]
+}
