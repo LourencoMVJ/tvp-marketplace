@@ -18,7 +18,7 @@ export function ProcurementBanner() {
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:ml-auto">
-            <Link href={ROUTES.procurement} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-6 text-sm font-semibold text-graphite-deep hover:bg-gold-hover">
+            <Link href={ROUTES.procurement} className="btn-white inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-sm font-semibold transition hover:bg-white/90">
               <Plus aria-hidden className="size-5" /> Solicitar procura
             </Link>
             <Link href={ROUTES.howItWorks} className="inline-flex h-12 items-center justify-center rounded-xl border border-white/70 px-6 text-sm font-semibold text-white hover:bg-white/10">

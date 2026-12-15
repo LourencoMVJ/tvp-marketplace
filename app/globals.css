@@ -134,3 +134,7 @@ html[data-theme="dark"] .theme-iphone { --mist: #1a1b1d; --titanium: #34363a; }
 
 /* Opção seleccionada do formulário: fundo branco e texto escuro em qualquer tema. */
 .option-selected { background-color: #fff !important; color: #171819 !important; }
+
+/* Botão branco com texto preto, igual em qualquer tema (sobre imagens escuras). */
+.btn-white { background-color: #fff !important; color: #171819 !important; }
+.btn-white:hover { background-color: rgb(255 255 255 / 0.9) !important; }
