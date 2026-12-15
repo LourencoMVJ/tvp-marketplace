@@ -47,7 +47,7 @@ GLOBAL = {
  "iluminacao":"estúdio suave, produto realista, sem brilhos estourados",
  "ecra":"ligado, com fundo de ecrã neutro e abstrato em cinzento ou azul claro, sem texto, sem apps, sem hora nem notificações",
  "proibido":["logótipos de terceiros e a marca da maçã em destaque", "texto e marcas de água", "mãos, capas, acessórios, cabos", "vários telemóveis na mesma imagem", "reflexos de pessoas ou cenários"],
- "consistencia":"MESMA escala, mesmo ângulo, mesma luz e mesma sombra em todas as 37 imagens para a grelha ficar uniforme",
+ "consistencia":"MESMA escala, mesmo ângulo, mesma luz e mesma sombra em todas as 36 imagens para a grelha ficar uniforme",
  "ficheiro":"public/images/marketplace/iphones/{id}.webp (o id é o do modelo; ver campo id)",
  "ficheiro_opcional_costas":"public/images/marketplace/iphones/{id}-costas.webp, mesma regra de fundo, vista traseira para mostrar o módulo de câmara",
 }

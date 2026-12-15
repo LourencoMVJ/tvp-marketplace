@@ -3,9 +3,9 @@
 Spec completa em [`iphones-imagens.json`](./iphones-imagens.json) (gerada por `gen_iphones.py`).
 
 ## O que gerar
-- **37 imagens**, uma por modelo, lista em `modelos[]` (cada uma com `id`, `prompt` pronto a colar e `ficheiro`).
+- **36 imagens**, uma por modelo, lista em `modelos[]` (cada uma com `id`, `prompt` pronto a colar e `ficheiro`).
 - Regras comuns no bloco `global`: quadrado 1:1, 1600 px, fundo branco puro, um telemóvel em 3/4, ecrã ligado com fundo abstrato sem texto, sem mãos, capas, logótipos ou marcas de água.
-- **Consistência é o mais importante**: mesma escala, ângulo e luz nas 37, porque os cards ficam lado a lado.
+- **Consistência é o mais importante**: mesma escala, ângulo e luz nas 36, porque os cards ficam lado a lado.
 
 ## Ordem de prioridade
 1. Destaques da página: `iphone-17-pro`, `iphone-17`, `iphone-16-pro`, `iphone-16`.
