@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { LOCALE_COOKIE, THEME_COOKIE, translate, type Locale, type Theme } from "@/lib/i18n";
 
 interface Preferences {
@@ -17,10 +17,18 @@ const saveCookie = (name: string, value: string) => {
   document.cookie = `${name}=${value}; path=/; max-age=31536000; samesite=lax`;
 };
 
-/** Tema e idioma: iniciam com o cookie lido no servidor (sem flash) e guardam a escolha em cookie. */
-export function PreferencesProvider({ initialLocale, initialTheme, children }: { initialLocale: Locale; initialTheme: Theme; children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(initialLocale);
-  const [theme, setThemeState] = useState<Theme>(initialTheme);
+const readCookie = (name: string) => document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`))?.[1];
+
+/** Tema e idioma: guardados em cookie e lidos no cliente (o script do layout já aplicou o tema antes da pintura). */
+export function PreferencesProvider({ children }: { children: ReactNode }) {
+  const [locale, setLocaleState] = useState<Locale>("pt");
+  const [theme, setThemeState] = useState<Theme>("light");
+
+  useEffect(() => {
+    // Sincroniza depois da hidratação para não gerar diferenças com o HTML estático.
+    setLocaleState(readCookie(LOCALE_COOKIE) === "en" ? "en" : "pt");
+    setThemeState(readCookie(THEME_COOKIE) === "dark" ? "dark" : "light");
+  }, []);
 
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);

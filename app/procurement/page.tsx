@@ -3,16 +3,12 @@ import Link from "next/link";
 import { MarketplaceFooter } from "@/components/MarketplaceFooter";
 import { MarketplaceHeader } from "@/components/MarketplaceHeader";
 import { T } from "@/components/T";
-import { ProcurementForm } from "@/components/procurement/ProcurementForm";
-import { products } from "@/data/products";
+import { ProcurementFormLoader } from "@/components/procurement/ProcurementFormLoader";
 import { ROUTES } from "@/lib/routes";
 
 export const metadata = { title: "Solicitar procurement | THE VISION PROCUREMENT" };
 
-export default async function ProcurementPage({ searchParams }: { searchParams: Promise<{ produto?: string }> }) {
-  const { produto } = await searchParams;
-  const initialProduct = products.find((p) => p.id === produto)?.title ?? "";
-
+export default function ProcurementPage() {
   return (
     <>
       <MarketplaceHeader />
@@ -30,7 +26,7 @@ export default async function ProcurementPage({ searchParams }: { searchParams: 
         </p>
         <p className="mt-2 text-sm text-muted"><T>Sem cobrança nesta fase: o pedido serve para receber uma proposta.</T></p>
         <div className="mt-8">
-          <ProcurementForm initialProduct={initialProduct} />
+          <ProcurementFormLoader />
         </div>
       </main>
       <MarketplaceFooter />

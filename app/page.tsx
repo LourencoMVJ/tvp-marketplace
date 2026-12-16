@@ -9,9 +9,6 @@ import { products } from "@/data/products";
 import { shuffle } from "@/lib/shuffle";
 import { ProcurementBanner } from "@/components/ProcurementBanner";
 
-/** Cada visita sorteia produtos diferentes: a página não pode ser estática. */
-export const dynamic = "force-dynamic";
-
 /** 3 linhas de destaques e 2 de promoções, a 6 colunas, sem repetir produtos entre as duas listas. */
 const FEATURED_COUNT = 15;
 const PROMO_COUNT = 10;

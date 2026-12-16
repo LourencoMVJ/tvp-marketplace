@@ -13,6 +13,12 @@ import { ROUTES, catalogHref } from "@/lib/routes";
 
 const SURFACE = { "--card-media": "#f5f5f5", "--surface-page": "#ffffff" } as CSSProperties;
 
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return products.map((p) => ({ id: p.id }));
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const product = products.find((p) => p.id === id);
