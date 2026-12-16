@@ -10,7 +10,22 @@
   --gold-hover: #aa873a;
   --ink: #202124;
   --muted: #676761;
-  --line: #dedad3;
+  --line: #e5e8eb;
+  /* Texto pequeno em dourado: contraste AA (>= 4.5:1) sobre base, branco e champagne. */
+  --gold-text: #775b1e;
+  --hero-from: #f1e7dc;
+  --hero-to: #e7d6c4;
+  /* Superfícies (Product Card Studio). Predefinição activa: Porcelain. Trocar com <html data-surface="gallery">. */
+  --surface-page: #f7f8fa;
+  --surface-section: #f0f2f4;
+  --card-media: #f4f5f6;
+}
+
+html[data-surface="gallery"] {
+  --surface-page: #f2f4f6;
+  --surface-section: #ffffff;
+  --card-media: #edf0f3;
+  --line: #e1e5e9;
 }
 
 @theme inline {
@@ -23,17 +38,25 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-line: var(--line);
+  --color-gold-text: var(--gold-text);
+  --color-hero-from: var(--hero-from);
+  --color-hero-to: var(--hero-to);
   --font-sans: var(--font-jakarta), system-ui, sans-serif;
 }
 
 html { scroll-behavior: smooth; }
-body { background: var(--base); color: var(--ink); font-family: var(--font-sans); }
+
+/* Equivale a um zoom-out de 20% em Windows/Linux (desktop e tablet). Em Mac e mobile mantém-se 100%. */
+@media (min-width: 768px) {
+  html:not([data-os="mac"]) { zoom: 0.8; }
+}
+body { background: var(--surface-page); color: var(--ink); font-family: var(--font-sans); }
 
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
 .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
 .card-lift:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(34,35,37,.12); }
-.img-zoom img { transition: transform .4s ease; }
+.img-zoom img { transition: transform .3s ease; }
 .card-lift:hover .img-zoom img { transform: scale(1.04); }
 
 @media (prefers-reduced-motion: reduce) {
@@ -42,3 +65,76 @@ body { background: var(--base); color: var(--ink); font-family: var(--font-sans)
   .card-lift:hover { transform: none; }
   .card-lift:hover .img-zoom img { transform: none; }
 }
+
+@keyframes hero-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.hero-enter { animation: hero-enter .3s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .hero-enter { animation: none; } }
+
+
+/* Esbate a margem esquerda da imagem inteira para se fundir com o fundo desfocado. */
+.hero-fade-left {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%);
+  mask-image: linear-gradient(to right, transparent 0, #000 22%);
+}
+
+/* Página de iPhones: identidade Midnight Titanium (secções claras 65%, escuras 25%, acentos 10%). */
+.theme-iphone { --mid: #08172b; --navy: #142b49; --blue: #2563b8; --titanium: #dce2ea; --mist: #f4f5f7; --champ: #c6a875; }
+
+/* Tema escuro: remapeia as variáveis do projecto e as cores fixas mais usadas nos componentes. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --base: #17181a;
+  --white: #1f2022;
+  --silver: #2a2b2e;
+  --ink: #e7e5e0;
+  --muted: #a3a099;
+  --line: #34363a;
+  --gold-text: #d9b970;
+  --surface-page: #121314;
+  --surface-section: #1a1b1d;
+  --card-media: #ecebe7;
+  --logo-main: #be9c50;
+  --logo-accent: #d8bc7c;
+  --logo-text: #ffffff;
+  --logo-sub: #e8e8e5;
+}
+html[data-theme="dark"][data-surface="gallery"] { --surface-page: #121314; --card-media: #ecebe7; --line: #34363a; }
+html[data-theme="dark"] [class*="text-[#292a28]"],
+html[data-theme="dark"] [class*="text-[#25282d]"],
+html[data-theme="dark"] [class*="text-[#171819]"] { color: var(--ink); }
+html[data-theme="dark"] .text-graphite-deep,
+html[data-theme="dark"] .text-graphite { color: var(--ink); }
+html[data-theme="dark"] [class*="bg-[#292a28]"] { background-color: #e7e5e0; color: #171819; }
+html[data-theme="dark"] .fixed[class*="bg-[#292a28]"] { background-color: #e7e5e0; }
+html[data-theme="dark"] [class*="bg-[#25282d]"] { background-color: #e7e5e0; color: #171819; }
+html[data-theme="dark"] [class*="bg-[#292a28]"] *,
+html[data-theme="dark"] [class*="bg-[#25282d]"] * { color: inherit; }
+html[data-theme="dark"] [class*="bg-[#f5f5f5]"] { background-color: #2a2b2e; }
+html[data-theme="dark"] [class*="border-[#292a28]"] { border-color: #e7e5e0; }
+html[data-theme="dark"] [class*="text-[#817d74]"],
+html[data-theme="dark"] [class*="text-[#89847b]"],
+html[data-theme="dark"] [class*="text-[#716d64]"] { color: var(--muted); }
+html[data-theme="dark"] .bg-white { background-color: #1f2022; }
+html[data-theme="dark"] .bg-white\/90 { background-color: rgb(31 32 34 / 0.9); }
+html[data-theme="dark"] .bg-white\/90,
+html[data-theme="dark"] .bg-white\/95 { background-color: rgb(31 32 34 / 0.92); }
+html[data-theme="dark"] [class*="shadow-[0_16px_36px"] { box-shadow: 0 16px 36px rgba(0,0,0,.5); }
+html[data-theme="dark"] .theme-iphone { --mist: #1a1b1d; --titanium: #34363a; }
+
+/* Texto sobre imagem (heros): branco em qualquer tema. Não se aplica à hero de iPhones (fundo claro). */
+.on-image-text { color: #fff !important; }
+.on-image-text.opacity-85 { opacity: .85; }
+
+/* Barra de scroll horizontal discreta (fornecedores em alta): trilho fino e polegar em dourado. */
+.scroll-brand { scrollbar-width: thin; scrollbar-color: var(--gold) transparent; }
+.scroll-brand::-webkit-scrollbar { height: 6px; }
+.scroll-brand::-webkit-scrollbar-track { background: color-mix(in srgb, var(--line) 70%, transparent); border-radius: 999px; }
+.scroll-brand::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 999px; }
+.scroll-brand::-webkit-scrollbar-thumb:hover { background: var(--gold-hover); }
+
+/* Opção seleccionada do formulário: fundo branco e texto escuro em qualquer tema. */
+.option-selected { background-color: #fff !important; color: #171819 !important; }
+
+/* Botão branco com texto preto, igual em qualquer tema (sobre imagens escuras). */
+.btn-white { background-color: #fff !important; color: #171819 !important; }
+.btn-white:hover { background-color: rgb(255 255 255 / 0.9) !important; }

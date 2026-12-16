@@ -1,6 +1,9 @@
+import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { MarketplaceFooter } from "@/components/MarketplaceFooter";
 import { MarketplaceHeader } from "@/components/MarketplaceHeader";
+import { T } from "@/components/T";
+import { ProcurementFormLoader } from "@/components/procurement/ProcurementFormLoader";
 import { ROUTES } from "@/lib/routes";
 
 export const metadata = { title: "Solicitar procurement | THE VISION PROCUREMENT" };
@@ -9,16 +12,22 @@ export default function ProcurementPage() {
   return (
     <>
       <MarketplaceHeader />
-      <main className="mx-auto min-h-[50vh] max-w-[720px] px-4 py-12">
-        <h1 className="text-2xl font-bold text-graphite-deep">Solicitar procurement</h1>
-        <p className="mt-3 text-ink">
-          O formulário de pedido de cotação e de procura personalizada ainda não está ligado. Nesta fase não é efectuada nenhuma cobrança
-          nem criado nenhum pedido.
-        </p>
-        <p className="mt-2 text-sm text-muted">Estado: pendente de implementação (fluxo real a definir com a equipa).</p>
-        <Link href={ROUTES.home} className="mt-6 inline-flex h-12 items-center rounded-xl border border-line px-6 text-sm font-semibold hover:border-gold">
-          Voltar ao Marketplace
+      <main className="mx-auto min-h-[50vh] max-w-[760px] px-4 py-8">
+        <Link
+          href={ROUTES.home}
+          className="grid size-11 place-items-center rounded-full border border-line bg-white text-graphite-deep transition-colors hover:border-[#292a28]"
+        >
+          <ArrowLeft aria-hidden className="size-5" />
+          <span className="sr-only"><T>Voltar ao Marketplace</T></span>
         </Link>
+        <h1 className="mt-6 text-3xl font-bold tracking-[-0.02em] text-graphite-deep"><T>Solicitar procurement</T></h1>
+        <p className="mt-3 text-ink">
+          <T>Diga-nos o que precisa e a nossa equipa procura o fornecedor, confirma preço e condições e acompanha a importação da China até Moçambique.</T>
+        </p>
+        <p className="mt-2 text-sm text-muted"><T>Sem cobrança nesta fase: o pedido serve para receber uma proposta.</T></p>
+        <div className="mt-8">
+          <ProcurementFormLoader />
+        </div>
       </main>
       <MarketplaceFooter />
     </>
