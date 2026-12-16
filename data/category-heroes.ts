@@ -1,6 +1,7 @@
 import type { CategoryHeroData, CategorySlug } from "./types";
 
-const img = (f: string) => `/images/marketplace/heroes/${f}`;
+import { asset } from "@/lib/asset";
+const img = (f: string) => asset(`/images/marketplace/heroes/${f}`);
 
 /**
  * Heroes individuais aprovadas (ver docs/collaboration/CATEGORY_HERO_IMAGE_GUIDE.md).

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import Image from "next/image";
 
 export function MarketplaceHero() {
@@ -5,7 +6,7 @@ export function MarketplaceHero() {
     <section aria-labelledby="hero-title" className="mx-auto max-w-[1440px] px-3 pt-3 lg:px-6">
       <div className="relative isolate overflow-hidden rounded-xl bg-graphite-deep">
         <Image
-          src="/images/marketplace/hero-marketplace.webp"
+          src={asset("/images/marketplace/hero-marketplace.webp")}
           alt=""
           fill
           priority

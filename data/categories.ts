@@ -1,7 +1,8 @@
 import { categoryHeroes } from "./category-heroes";
 import type { Category } from "./types";
 
-const img = (f: string) => `/images/marketplace/${f}`;
+import { asset } from "@/lib/asset";
+const img = (f: string) => asset(`/images/marketplace/${f}`);
 
 const base: Category[] = [
   { slug: "iphones", label: "iPhones", navLabel: "iPhones", href: "/iphones" },

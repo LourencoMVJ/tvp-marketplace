@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import { Box, ShoppingCart } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -21,7 +22,7 @@ export function MarketplaceFooter() {
   return (
     <footer className="mx-auto max-w-[1440px] px-3 pb-3 lg:px-6">
       <div className="relative isolate overflow-hidden rounded-2xl bg-graphite-deep text-white">
-        <Image src="/images/marketplace/footer-port.webp" alt="" fill loading="lazy" sizes="1440px" className="-z-20 object-cover opacity-60" />
+        <Image src={asset("/images/marketplace/footer-port.webp")} alt="" fill loading="lazy" sizes="1440px" className="-z-20 object-cover opacity-60" />
         <div aria-hidden className="absolute inset-0 -z-10 bg-graphite-deep/80" />
         <div className="flex flex-col gap-6 px-6 py-8 lg:flex-row lg:items-center lg:px-10">
           <Logo variant="dark" className="h-12 w-auto self-start" />

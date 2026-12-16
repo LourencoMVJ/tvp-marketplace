@@ -1,6 +1,7 @@
 import type { Product } from "./types";
 
-const img = (f: string) => `/images/marketplace/${f}`;
+import { asset } from "@/lib/asset";
+const img = (f: string) => asset(`/images/marketplace/${f}`);
 
 /** Fixtures de demonstração: nenhum preço é final nem confirmado. */
 const baseProducts: Product[] = [

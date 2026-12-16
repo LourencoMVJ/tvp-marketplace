@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import Image from "next/image";
 
 /** Imagem de hero com os iPhones já compostos; todo o texto é HTML, sobre o espaço livre à esquerda. */
@@ -8,7 +9,7 @@ export function IPhoneHero() {
         {/* A imagem cobre o cartão; o enquadramento vertical (40%) mantém os três telemóveis inteiros. */}
         <div className="relative order-2 aspect-[1672/941] w-full lg:absolute lg:inset-0 lg:aspect-auto">
           <Image
-            src="/images/marketplace/iphones/hero-iphones.png"
+            src={asset("/images/marketplace/iphones/hero-iphones.png")}
             alt=""
             fill
             priority
